@@ -12,7 +12,7 @@
     "engine_version": "Creative Mind 360 Kernel v2.5",
     "status": "ONLINE // MONITORING",
     "status_color": "#10B981",
-    "last_sync": "2026-12-06T20:09:00.181Z",
+    "last_sync": "2026-12-07T06:21:44.726Z",
     "location": "Santo André, SP ",
     "uptime": "99.98%"
   },
@@ -20,67 +20,92 @@
     "public_repos": 3,
     "active_branches": "main",
     "primary_domain": "Backend Systems & Web Engines",
-    "total_byte_size": "133.5 KB"
+    "total_byte_size": "188.3 KB"
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 76357,
-      "pct": "38.8%",
-      "rawPct": 38.76521147568449,
+      "pct": "30.2%",
+      "rawPct": 30.165609222284555,
       "color": "#F7DF1E"
+    },
+    {
+      "name": "Python",
+      "bytes": 60819,
+      "pct": "24.0%",
+      "rawPct": 24.027164337128546,
+      "color": "#38BDF8"
     },
     {
       "name": "TypeScript",
       "bytes": 42500,
-      "pct": "21.6%",
-      "rawPct": 21.576561254588192,
+      "pct": "16.8%",
+      "rawPct": 16.790057125700244,
       "color": "#3178C6"
     },
     {
       "name": "HTML5 / Web",
-      "bytes": 26143,
-      "pct": "13.3%",
-      "rawPct": 13.27237743243998,
+      "bytes": 34848,
+      "pct": "13.8%",
+      "rawPct": 13.767056722738873,
       "color": "#E34F26"
-    },
-    {
-      "name": "Python",
-      "bytes": 16538,
-      "pct": "8.4%",
-      "rawPct": 8.396074588903048,
-      "color": "#38BDF8"
     },
     {
       "name": "Dart (Flutter)",
       "bytes": 14200,
-      "pct": "7.2%",
-      "rawPct": 7.209109878003585,
+      "pct": "5.6%",
+      "rawPct": 5.609854380822199,
       "color": "#00D2B8"
     },
     {
       "name": "Java (Spring)",
       "bytes": 14143,
-      "pct": "7.2%",
-      "rawPct": 7.1801719017327255,
+      "pct": "5.6%",
+      "rawPct": 5.587335951265378,
       "color": "#ED8B00"
     },
     {
       "name": "SQL (Database)",
       "bytes": 3600,
-      "pct": "1.8%",
-      "rawPct": 1.8276616592121764,
+      "pct": "1.4%",
+      "rawPct": 1.4222166035887265,
       "color": "#336791"
     },
     {
       "name": "Tailwind CSS",
       "bytes": 3492,
-      "pct": "1.8%",
-      "rawPct": 1.772831809435811,
+      "pct": "1.4%",
+      "rawPct": 1.3795501054810648,
       "color": "#06B6D4"
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 1828,
+      "pct": "0.7%",
+      "rawPct": 0.7221699864889423,
+      "color": "#38BDF8"
+    },
+    {
+      "name": "Shell",
+      "bytes": 1339,
+      "pct": "0.5%",
+      "rawPct": 0.5289855645014736,
+      "color": "#38BDF8"
     }
   ],
   "real_projects": [
+    {
+      "id": "ytb_down",
+      "name": "ytb_down",
+      "domain": "PYTHON ARCHITECTURE",
+      "description": "Baixar videos e audio",
+      "tech": "Python • Git • Main",
+      "status": "ACTIVE",
+      "stars": 0,
+      "forks": 0,
+      "color": "#A855F7"
+    },
     {
       "id": "ikkimai",
       "name": "ikkimai",
@@ -91,17 +116,6 @@
       "stars": 0,
       "forks": 0,
       "color": "#38BDF8"
-    },
-    {
-      "id": "ytb_down",
-      "name": "ytb_down",
-      "domain": "HTML ARCHITECTURE",
-      "description": "Baixar videos e audio",
-      "tech": "HTML • Git • Main",
-      "status": "ACTIVE",
-      "stars": 0,
-      "forks": 0,
-      "color": "#F59E0B"
     },
     {
       "id": "sales-api",
