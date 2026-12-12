@@ -12,7 +12,7 @@
     "engine_version": "Creative Mind 360 Kernel v2.5",
     "status": "ONLINE // MONITORING",
     "status_color": "#10B981",
-    "last_sync": "2026-12-11T05:35:40.522Z",
+    "last_sync": "2026-12-12T05:08:48.205Z",
     "location": "Santo André, SP ",
     "uptime": "99.98%"
   },
@@ -20,92 +20,81 @@
     "public_repos": 3,
     "active_branches": "main",
     "primary_domain": "Backend Systems & Web Engines",
-    "total_byte_size": "188.3 KB"
+    "total_byte_size": "195.2 KB"
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 76357,
-      "pct": "30.2%",
-      "rawPct": 30.165609222284555,
+      "pct": "29.4%",
+      "rawPct": 29.350579462243665,
       "color": "#F7DF1E"
     },
     {
       "name": "Python",
-      "bytes": 60819,
-      "pct": "24.0%",
-      "rawPct": 24.027164337128546,
+      "bytes": 67848,
+      "pct": "26.1%",
+      "rawPct": 26.079837020237935,
       "color": "#38BDF8"
     },
     {
       "name": "TypeScript",
       "bytes": 42500,
-      "pct": "16.8%",
-      "rawPct": 16.790057125700244,
+      "pct": "16.3%",
+      "rawPct": 16.3364148296208,
       "color": "#3178C6"
     },
     {
       "name": "HTML5 / Web",
       "bytes": 34848,
-      "pct": "13.8%",
-      "rawPct": 13.767056722738873,
+      "pct": "13.4%",
+      "rawPct": 13.395091387826488,
       "color": "#E34F26"
     },
     {
       "name": "Dart (Flutter)",
       "bytes": 14200,
-      "pct": "5.6%",
-      "rawPct": 5.609854380822199,
+      "pct": "5.5%",
+      "rawPct": 5.458284484249774,
       "color": "#00D2B8"
     },
     {
       "name": "Java (Spring)",
       "bytes": 14143,
-      "pct": "5.6%",
-      "rawPct": 5.587335951265378,
+      "pct": "5.4%",
+      "rawPct": 5.436374469066518,
       "color": "#ED8B00"
     },
     {
       "name": "SQL (Database)",
       "bytes": 3600,
       "pct": "1.4%",
-      "rawPct": 1.4222166035887265,
+      "rawPct": 1.3837904326267032,
       "color": "#336791"
     },
     {
       "name": "Tailwind CSS",
       "bytes": 3492,
-      "pct": "1.4%",
-      "rawPct": 1.3795501054810648,
+      "pct": "1.3%",
+      "rawPct": 1.3422767196479022,
       "color": "#06B6D4"
     },
     {
       "name": "Dockerfile",
       "bytes": 1828,
       "pct": "0.7%",
-      "rawPct": 0.7221699864889423,
+      "rawPct": 0.7026580307893372,
       "color": "#38BDF8"
     },
     {
       "name": "Shell",
       "bytes": 1339,
       "pct": "0.5%",
-      "rawPct": 0.5289855645014736,
+      "rawPct": 0.5146931636908766,
       "color": "#38BDF8"
     }
   ],
   "real_projects": [
-    {
-      "id": "ikkimai",
-      "name": "ikkimai",
-      "domain": "JAVASCRIPT ARCHITECTURE",
-      "description": "Core repository codebase managed by Nicolas Maial.",
-      "tech": "JavaScript • Git • Main",
-      "status": "ACTIVE",
-      "stars": 0,
-      "forks": 0,
-      "color": "#38BDF8"
-    },
     {
       "id": "ytb_down",
       "name": "ytb_down",
@@ -116,6 +105,17 @@
       "stars": 0,
       "forks": 0,
       "color": "#A855F7"
+    },
+    {
+      "id": "ikkimai",
+      "name": "ikkimai",
+      "domain": "JAVASCRIPT ARCHITECTURE",
+      "description": "Core repository codebase managed by Nicolas Maial.",
+      "tech": "JavaScript • Git • Main",
+      "status": "ACTIVE",
+      "stars": 0,
+      "forks": 0,
+      "color": "#38BDF8"
     },
     {
       "id": "sales-api",
