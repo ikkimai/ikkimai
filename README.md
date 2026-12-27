@@ -1,99 +1,138 @@
-# ⚡ Nicolas Maial // Software Engineer & Systems Architect
-
-<p align="center">
-  <img alt="Creative Mind OS 360 Matrix" src="assets/senior_dashboard.svg?v=1798394076792" width="100%">
+<p align="right">
+  <strong>🇺🇸 English</strong> &nbsp;|&nbsp; <a href="README.pt-BR.md">🇧🇷 Português</a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:nicolasgmaial@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/ikkimai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg">
+    <img alt="Nicolas Gonçalves Maial — Full-Stack Software Engineer &amp; Systems Architect" src="assets/hero-en-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicolas-goncalves-maial/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nicolasgmaial@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/5511941781689"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://github.com/ikkimai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
 </p>
 
 ---
 
-### 🧠 Executive Overview
+### 💡 Executive Overview
 
-Software Engineer & Systems Architect based in **Santo André, SP - Brazil**. Focused on reliable backend services, RESTful APIs, clean architecture, and vector graphics automation engines.
+I design and build end-to-end software systems — from resilient backend APIs and clean domain architectures to modern web, mobile, and automated engineering pipelines.
 
-- 🔭 **Current Focus:** Enterprise Spring Boot services, Node.js engines, automated pipelines and media processing scripts.
-- ⚡ **Engineering Principles:** Clean Code, Separation of Concerns, Domain-Driven Design (DDD), automated CI/CD.
-- 🎯 **Availability:** Open for Software Engineering & Backend opportunities (Remote & Hybrid).
+- 🏗️ **Architecture & Backend:** RESTful APIs, Clean Architecture, DDD, Spring Boot, Node.js, relational databases, and scalable service design.
+- 🎨 **Full-Stack & Mobile:** Modern TypeScript/JavaScript web interfaces, Tailwind CSS, Flutter/Dart apps, and zero-dependency SVG engines.
+- ⚙️ **Automation & Living Systems:** Self-updating CI/CD pipelines with GitHub Actions, telemetry sync, media utilities, and pragmatic developer tooling.
 
 ---
 
-### 🛠️ Technical Competence Matrix
+### 📊 Live Engineering Telemetry & All Languages
+
+<sub>Automatically synced with GitHub — whenever a new repository, commit, or programming language appears, the dashboards below scale and update themselves.</sub>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-en-light.svg">
+    <img alt="Real-Time Engineering Telemetry" src="assets/telemetry-en-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/languages-en-light.svg">
+    <img alt="Complete Language Spectrum" src="assets/languages-en-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/CSS-264DE4?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Dockerfile-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Dockerfile" />
+  <img src="https://img.shields.io/badge/Shell-89E051?style=flat-square&logo=gnubash&logoColor=111827" alt="Shell" />
+</p>
+
+---
+
+### 🧩 Technical Ecosystem & Architecture
+
+<sub>Current auto-detected architectural focus: <b>Full-Stack Web · Backend APIs</b></sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>☕ Backend & Systems Architecture</h4>
-      <ul>
-        <li><b>Languages:</b> Java 17/21, JavaScript (ES6+), Python, SQL</li>
-        <li><b>Frameworks:</b> Spring Boot, Spring Data JPA, Spring Security, Express, Node.js</li>
-        <li><b>Databases:</b> PostgreSQL, MySQL, H2 Database</li>
-        <li><b>Architecture:</b> RESTful APIs, Clean Architecture, MVC, Microservices</li>
-      </ul>
+      <h4>⚙️ Backend & Systems Architecture</h4>
+      <p><code>Java 17/21</code> · <code>Spring Boot</code> · <code>Spring Data JPA</code> · <code>Spring Security</code> · <code>Node.js</code> · <code>Express</code> · <code>Python</code> · <code>RESTful APIs</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🌐 Web, Automation & DevOps</h4>
-      <ul>
-        <li><b>Frontend:</b> HTML5, CSS3, JavaScript, Responsive UI</li>
-        <li><b>DevOps & CI/CD:</b> GitHub Actions, Git, Docker, Automated Telemetry</li>
-        <li><b>Tools & Testing:</b> Maven, Postman, JUnit, Fast-XML-Parser</li>
-        <li><b>Specialization:</b> Vector Graphics (SVG Engines), Media Automation</li>
-      </ul>
+      <h4>🌐 Frontend, Web & Mobile</h4>
+      <p><code>TypeScript</code> · <code>JavaScript (ES6+)</code> · <code>HTML5</code> · <code>CSS3</code> · <code>Tailwind CSS</code> · <code>Responsive UI</code> · <code>Dart</code> · <code>Flutter</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗄️ Data & Persistence</h4>
+      <p><code>PostgreSQL</code> · <code>MySQL</code> · <code>SQL</code> · <code>H2 Database</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🚀 DevOps, Automation & Quality</h4>
+      <p><code>Git</code> · <code>GitHub Actions</code> · <code>Docker</code> · <code>Maven</code> · <code>Postman</code> · <code>JUnit</code> · <code>CI/CD</code> · <code>Shell</code></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🚀 Verified Repository Nodes (Quadro 360)
+### 🚀 Project Showcase (Auto-Synced)
+
+A high-level view of key public repositories so you can understand my architecture and engineering style in seconds. Newly created GitHub repositories are indexed here automatically.
 
 <table>
   <thead>
     <tr>
-      <th>Repository</th>
-      <th>Stack & Domain</th>
-      <th>Architectural Summary</th>
-      <th>Status</th>
+      <th align="left">Project</th>
+      <th align="left">Stack & Domain</th>
+      <th align="left">Architectural Summary</th>
+      <th align="center">Activity</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><b><a href="https://github.com/ikkimai/Sales-API">Sales-API</a></b></td>
-      <td><code>Java / Spring Boot</code></td>
-      <td>API REST robusta para processamento e controle de vendas, relatórios analíticos por vendedor e persistência estruturada.</td>
-      <td><code>Production Ready</code></td>
+      <td><b><a href="https://github.com/ikkimai/Sales-API">Sales-API</a></b><br><sub>Backend API</sub></td>
+      <td><code>Java · Spring Boot · JPA · SQL</code></td>
+      <td>Structured REST API for sales lifecycle management, seller analytics summaries, and clean layered persistence.</td>
+      <td align="center"><code>Apr 2026</code></td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/ikkimai/ikkimai">Creative Mind OS Engine</a></b></td>
-      <td><code>JavaScript / Node.js</code></td>
-      <td>Engine de computação gráfica vetorial zero-dependency orquestrando perfil autônomo com sincronização em tempo real via GitHub Actions.</td>
-      <td><code>Live 360 Engine</code></td>
+      <td><b><a href="https://github.com/ikkimai/ikkimai">ikkimai</a></b><br><sub>Autonomous Profile Engine</sub></td>
+      <td><code>Node.js · SVG Engine · GitHub Actions</code></td>
+      <td>Zero-dependency vector graphics &amp; telemetry engine that automatically syncs GitHub metrics, languages, and bilingual READMEs.</td>
+      <td align="center"><code>Dec 2026</code></td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/ikkimai/ytb_down">ytb_down</a></b></td>
-      <td><code>Python / HTML</code></td>
-      <td>Script e pipeline de automação para download e extração de áudio e vídeo com interface direta.</td>
-      <td><code>Active Utility</code></td>
+      <td><b><a href="https://github.com/ikkimai/ytb_down">ytb_down</a></b> · <a href="https://ytb-dowl.vercel.app">Live ↗</a><br><sub>Media Automation</sub></td>
+      <td><code>Python · HTML · Automation</code></td>
+      <td>Automated pipeline and lightweight interface for streamlined audio and video extraction workflows.</td>
+      <td align="center"><code>Dec 2026</code></td>
     </tr>
   </tbody>
 </table>
 
 ---
 
-### 📈 Real-Time Engine Telemetry
+### 🤝 Let's Connect
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ikkimai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ikkimai&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+Open to **Full-Stack Software Engineering, Backend, and Systems Architecture** opportunities. Reach out via [LinkedIn](https://www.linkedin.com/in/nicolas-goncalves-maial/), [WhatsApp (+55 (11) 94178-1689)](https://wa.me/5511941781689), or [Email](mailto:nicolasgmaial@hotmail.com).
 
 ---
 
 <p align="center">
-  <i>⚡ Dynamic profile telemetry generated automatically by GitHub Actions and a custom Node.js vector graphics engine.</i><br>
-  <i>Heartbeat Sync: Sun, 27 Dec 2026 17:54:36 GMT</i>
+  <sub>⚡ Autonomous living profile powered by a custom zero-dependency Node.js SVG engine & GitHub Actions.<br>Last automatic sync: 2026-12-27 · 18:50 UTC</sub>
 </p>

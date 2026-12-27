@@ -1,25 +1,23 @@
 {
-  "name": "creative-mind-os",
-  "version": "1.0.0",
-  "description": "Creative Mind OS: The GitHub Profile that behaves like an Operating System. Powered by a custom Node.js vector graphics engine.",
+  "name": "ikkimai-profile-engine",
+  "version": "3.0.0",
+  "description": "Autonomous GitHub Profile Engine for Nicolas Gonçalves Maial — adaptive Dark/Light SVG dashboards, live telemetry sync, and bilingual README generation.",
   "main": "scripts/build.js",
   "type": "commonjs",
   "scripts": {
-    "build": "node scripts/build.js",
     "fetch": "node scripts/fetchStats.js",
+    "build": "node scripts/build.js",
+    "sync": "node scripts/fetchStats.js && node scripts/build.js",
     "dev": "node scripts/server.js",
-    "test": "node scripts/build.js && echo 'Build verification passed!'"
+    "test": "node scripts/build.js && echo Build verification passed"
   },
   "keywords": [
     "github-profile",
     "svg-engine",
-    "cyberpunk",
-    "operating-system",
-    "automation"
+    "github-actions",
+    "automation",
+    "telemetry"
   ],
-  "author": "Nicolas (Creative Mind)",
-  "license": "MIT",
-  "dependencies": {
-    "fast-xml-parser": "^5.11.0"
-  }
+  "author": "Nicolas Gonçalves Maial",
+  "license": "MIT"
 }

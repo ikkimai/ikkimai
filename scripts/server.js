@@ -1,132 +1,73 @@
 /**
- * Creative Mind OS - Local Live Preview & Simulation Server (`server.js`)
- * Serves index.html dashboard and dynamic API endpoints for real-time SVG engine testing.
- * Automatically clears require cache and sets no-cache headers so code edits reflect instantly.
+ * Local Live Preview Server (`server.js`)
+ * Serves index.html and live-rebuilt SVGs with Dark/Light and EN/PT-BR switching.
  */
+
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
 const PORT = process.env.PORT || 3000;
 const ROOT_DIR = path.join(__dirname, "..");
-const DATA_PATH = path.join(__dirname, "../api/github-data.json");
-const PROJECTS_PATH = path.join(__dirname, "../api/projects.json");
 
 const MIME_TYPES = {
-  ".html": "text/html",
-  ".svg": "image/svg+xml",
-  ".js": "application/javascript",
-  ".css": "text/css",
-  ".json": "application/json",
-  ".png": "image/png",
-  ".md": "text/markdown"
+  ".html": "text/html; charset=utf-8",
+  ".svg": "image/svg+xml; charset=utf-8",
+  ".js": "application/javascript; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".md": "text/markdown; charset=utf-8"
 };
 
-/**
- * Dynamically loads build.js and clears require cache so code updates inside scripts/engine/
- * reflect immediately without restarting the server process.
- */
-function runBuildClean() {
-  const engineDir = path.join(__dirname, "engine");
-  // Clear require cache for build.js and all modules inside engine/
+function rebuildClean() {
   Object.keys(require.cache).forEach((key) => {
-    if (key.includes("build.js") || key.includes("engine")) {
+    if (key.includes(`${path.sep}scripts${path.sep}`)) {
       delete require.cache[key];
     }
   });
-  const freshBuild = require("./build");
-  return freshBuild();
+  const build = require("./build");
+  build();
 }
 
-// Initial build on server startup
-console.log("[Server] Initializing base vector graphics build...");
-runBuildClean();
+try {
+  rebuildClean();
+} catch (err) {
+  console.warn("[Preview Server] Initial build warning:", err.message);
+}
 
 const server = http.createServer((req, res) => {
-  const url = req.url.split("?")[0];
+  const urlPath = (req.url || "/").split("?")[0];
 
-  // API Endpoint: /api/rebuild
-  if (url === "/api/rebuild" && req.method === "POST") {
-    const start = Date.now();
+  if (urlPath === "/api/rebuild" && req.method === "POST") {
     try {
-      runBuildClean();
-      const elapsed = Date.now() - start;
-      res.writeHead(200, { "Content-Type": "application/json", "Cache-Control": "no-store, no-cache, must-revalidate" });
-      res.end(JSON.stringify({ success: true, time: elapsed }));
+      const t0 = Date.now();
+      rebuildClean();
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ ok: true, ms: Date.now() - t0 }));
     } catch (err) {
-      res.writeHead(500, { "Content-Type": "application/json", "Cache-Control": "no-store, no-cache, must-revalidate" });
-      res.end(JSON.stringify({ success: false, error: err.message }));
+      res.writeHead(500, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ ok: false, error: err.message }));
     }
     return;
   }
 
-  // API Endpoint: /api/simulate-commit
-  if (url === "/api/simulate-commit" && req.method === "POST") {
-    try {
-      const data = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
-      const projects = JSON.parse(fs.readFileSync(PROJECTS_PATH, "utf8"));
+  const target = urlPath === "/" ? "index.html" : urlPath.replace(/^\/+/, "");
+  const fullPath = path.resolve(ROOT_DIR, target);
 
-      // Increment stats
-      data.stats.total_commits += 12;
-      data.stats.power_output_mw = parseFloat((data.stats.power_output_mw + 0.6).toFixed(1));
-
-      // Increment top project commits & height
-      if (projects.length > 0) {
-        projects[0].commits += 12;
-        if (projects[0].commits % 50 === 0) {
-          projects[0].floors += 1;
-          projects[0].height += 10;
-        }
-      }
-
-      fs.writeFileSync(DATA_PATH, JSON.stringify(data, null, 2));
-      fs.writeFileSync(PROJECTS_PATH, JSON.stringify(projects, null, 2));
-
-      // Rebuild graphics cleanly
-      runBuildClean();
-
-      res.writeHead(200, { "Content-Type": "application/json", "Cache-Control": "no-store, no-cache, must-revalidate" });
-      res.end(
-        JSON.stringify({
-          success: true,
-          commits: data.stats.total_commits,
-          mw: data.stats.power_output_mw
-        })
-      );
-    } catch (err) {
-      res.writeHead(500, { "Content-Type": "application/json", "Cache-Control": "no-store, no-cache, must-revalidate" });
-      res.end(JSON.stringify({ success: false, error: err.message }));
-    }
-    return;
-  }
-
-  // Static File Serving with No-Cache header for live SVG updates
-  let filePath = path.join(ROOT_DIR, url === "/" ? "index.html" : url);
-  const ext = path.extname(filePath).toLowerCase();
-
-  if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
-    const contentType = MIME_TYPES[ext] || "application/octet-stream";
-    fs.readFile(filePath, (err, content) => {
-      if (err) {
-        res.writeHead(500);
-        res.end("Server Error");
-      } else {
-        res.writeHead(200, {
-          "Content-Type": contentType,
-          "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0"
-        });
-        res.end(content);
-      }
-    });
-  } else {
+  if (!fullPath.startsWith(ROOT_DIR) || !fs.existsSync(fullPath) || fs.statSync(fullPath).isDirectory()) {
     res.writeHead(404, { "Content-Type": "text/plain" });
-    res.end("404 Not Found");
+    res.end("Not found");
+    return;
   }
+
+  const ext = path.extname(fullPath);
+  res.writeHead(200, {
+    "Content-Type": MIME_TYPES[ext] || "application/octet-stream",
+    "Cache-Control": "no-store"
+  });
+  fs.createReadStream(fullPath).pipe(res);
 });
 
 server.listen(PORT, () => {
-  console.log("==================================================");
-  console.log(`   CREATIVE MIND OS SIMULATOR LIVE ON PORT ${PORT}`);
-  console.log(`   👉 Open browser: http://localhost:${PORT}`);
-  console.log("==================================================");
+  console.log(`[Preview Server] Open http://localhost:${PORT} to inspect your GitHub Profile SVGs.`);
 });

@@ -1,0 +1,118 @@
+{
+  "user": {
+    "username": "ikkimai",
+    "name": "Nicolas Gonçalves Maial",
+    "shortName": "Nicolas Maial",
+    "location": {
+      "en": "Santo André, SP · Brazil",
+      "pt": "Santo André, SP · Brasil"
+    },
+    "role": {
+      "en": "Full-Stack Software Engineer & Systems Architect",
+      "pt": "Engenheiro de Software Full-Stack & Arquiteto de Sistemas"
+    },
+    "status": {
+      "en": "OPEN TO OPPORTUNITIES",
+      "pt": "ABERTO A OPORTUNIDADES"
+    },
+    "bio": {
+      "en": "I design and build end-to-end software systems — from resilient backend APIs and clean domain architectures to modern web, mobile, and automated engineering pipelines.",
+      "pt": "Projeto e construo sistemas de ponta a ponta — de APIs backend resilientes e arquiteturas limpas a aplicações web, mobile e pipelines automatizados de engenharia."
+    },
+    "highlights": {
+      "en": [
+        {
+          "icon": "🏗️",
+          "label": "Architecture & Backend",
+          "text": "RESTful APIs, Clean Architecture, DDD, Spring Boot, Node.js, relational databases, and scalable service design."
+        },
+        {
+          "icon": "🎨",
+          "label": "Full-Stack & Mobile",
+          "text": "Modern TypeScript/JavaScript web interfaces, Tailwind CSS, Flutter/Dart apps, and zero-dependency SVG engines."
+        },
+        {
+          "icon": "⚙️",
+          "label": "Automation & Living Systems",
+          "text": "Self-updating CI/CD pipelines with GitHub Actions, telemetry sync, media utilities, and pragmatic developer tooling."
+        }
+      ],
+      "pt": [
+        {
+          "icon": "🏗️",
+          "label": "Arquitetura & Backend",
+          "text": "APIs RESTful, Clean Architecture, DDD, Spring Boot, Node.js, bancos relacionais e design de serviços escaláveis."
+        },
+        {
+          "icon": "🎨",
+          "label": "Full-Stack & Mobile",
+          "text": "Interfaces web modernas em TypeScript/JavaScript, Tailwind CSS, apps em Flutter/Dart e engines SVG zero-dependency."
+        },
+        {
+          "icon": "⚙️",
+          "label": "Automação & Sistemas Vivos",
+          "text": "Pipelines autônomos com GitHub Actions, sincronização de telemetria em tempo real e ferramentas de produtividade."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "linkedin": "https://www.linkedin.com/in/nicolas-goncalves-maial/",
+    "github": "https://github.com/ikkimai",
+    "email": "nicolasgmaial@hotmail.com",
+    "whatsapp": "5511941781689",
+    "whatsappDisplay": "+55 (11) 94178-1689",
+    "portfolio": ""
+  },
+  "sync": {
+    "includePrivateStats": true,
+    "showPrivateRepoNames": false,
+    "maxShowcaseRepos": 8,
+    "minLanguagePercent": 0.1
+  },
+  "coreStack": {
+    "backend": ["Java 17/21", "Spring Boot", "Spring Data JPA", "Spring Security", "Node.js", "Express", "Python", "RESTful APIs"],
+    "frontend": ["TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS", "Responsive UI"],
+    "mobile": ["Dart", "Flutter"],
+    "database": ["PostgreSQL", "MySQL", "SQL", "H2 Database"],
+    "devops": ["Git", "GitHub Actions", "Docker", "Maven", "Postman", "JUnit", "CI/CD"]
+  },
+  "featuredOverrides": {
+    "Sales-API": {
+      "priority": 1,
+      "stack": "Java · Spring Boot · JPA · SQL",
+      "category": {
+        "en": "Backend API",
+        "pt": "API Backend"
+      },
+      "summary": {
+        "en": "Structured REST API for sales lifecycle management, seller analytics summaries, and clean layered persistence.",
+        "pt": "API REST estruturada para gestão de vendas, relatórios analíticos por vendedor e persistência em camadas."
+      }
+    },
+    "ikkimai": {
+      "priority": 2,
+      "stack": "Node.js · SVG Engine · GitHub Actions",
+      "category": {
+        "en": "Autonomous Profile Engine",
+        "pt": "Engine Autônoma de Perfil"
+      },
+      "summary": {
+        "en": "Zero-dependency vector graphics & telemetry engine that automatically syncs GitHub metrics, languages, and bilingual READMEs.",
+        "pt": "Engine vetorial zero-dependency que sincroniza automaticamente métricas do GitHub, linguagens e READMEs bilíngues."
+      }
+    },
+    "ytb_down": {
+      "priority": 3,
+      "stack": "Python · HTML · Automation",
+      "category": {
+        "en": "Media Automation",
+        "pt": "Automação de Mídia"
+      },
+      "summary": {
+        "en": "Automated pipeline and lightweight interface for streamlined audio and video extraction workflows.",
+        "pt": "Pipeline automatizado e interface leve para download e extração rápida de áudio e vídeo."
+      }
+    }
+  }
+}

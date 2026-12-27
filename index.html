@@ -3,168 +3,121 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Creative Mind OS // Engine Simulator</title>
+  <title>Nicolas Maial · GitHub Profile Preview</title>
   <style>
     :root {
-      --bg: #030305;
-      --text: #ffffff;
-      --font-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', sans-serif;
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #38bdf8;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body.light {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #0969da;
+    }
+    * { box-sizing: border-box; }
     body {
-      background-color: var(--bg);
+      margin: 0;
+      background: var(--bg);
       color: var(--text);
-      font-family: var(--font-ui);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: background 0.2s, color 0.2s;
     }
     header {
-      padding: 1.5rem 3rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
+      gap: 12px;
+      flex-wrap: wrap;
     }
-    .logo { font-size: 14px; font-weight: 600; letter-spacing: 2px; }
-    .btn {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.1);
-      color: #fff;
-      padding: 0.6rem 1.2rem;
-      border-radius: 6px;
-      font-family: var(--font-ui);
-      font-size: 13px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .btn:hover { background: rgba(255,255,255,0.1); }
-    main {
-      flex: 1;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 3rem;
-      overflow: auto;
-    }
-    .dashboard-container {
-      width: 940px;
-      height: 700px;
-      background: #000;
-      box-shadow: 0 40px 100px rgba(0,0,0,0.8);
-      border: 1px solid rgba(255,255,255,0.05);
-      border-radius: 20px;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .dashboard-container img {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-    .status-toast {
-      position: fixed;
-      bottom: 2rem;
-      right: 2rem;
-      background: #111;
-      border: 1px solid rgba(255,255,255,0.1);
-      color: #fff;
-      padding: 1rem 1.5rem;
+    .brand { font-weight: 700; font-size: 14px; letter-spacing: 0.3px; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    button {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
       border-radius: 8px;
+      padding: 6px 12px;
       font-size: 13px;
-      opacity: 0;
-      transform: translateY(20px);
-      transition: all 0.3s;
-      pointer-events: none;
+      font-weight: 600;
+      cursor: pointer;
     }
-    .status-toast.show {
-      opacity: 1;
-      transform: translateY(0);
+    button.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    main {
+      max-width: 980px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+    }
+    .hint {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 8px;
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="logo">CREATIVE MIND OS // PREVIEW</div>
-    <div style="display: flex; gap: 1rem;">
-      <button class="btn" onclick="rebuildEngine()">⟳ Rebuild Engine</button>
-      <button class="btn" onclick="simulateCommit()" style="background: #3b82f6; border-color: #3b82f6;">Simulate Activity</button>
+    <div class="brand">ikkimai · Autonomous GitHub Profile Preview</div>
+    <div class="controls">
+      <button id="btn-dark" class="active" onclick="setTheme('dark')">Dark Mode</button>
+      <button id="btn-light" onclick="setTheme('light')">Light Mode</button>
+      <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+      <button id="btn-pt" onclick="setLang('pt')">PT-BR</button>
+      <button onclick="rebuild()">Rebuild</button>
     </div>
   </header>
-
   <main>
-    <div class="dashboard-container" id="svg-host">
-      <img src="assets/senior_dashboard.svg" alt="Master Dashboard" id="master-svg" onerror="loadInlineSvg()" />
-    </div>
+    <div class="card"><img id="img-hero" alt="Hero Banner" /></div>
+    <div class="card"><img id="img-telemetry" alt="Engineering Telemetry" /></div>
+    <div class="card"><img id="img-languages" alt="Language Spectrum" /></div>
+    <div class="hint">GitHub automatically switches between Dark and Light SVGs based on each visitor's GitHub theme.</div>
   </main>
-
-  <div class="status-toast" id="toast">Update Successful</div>
-
   <script>
-    function showToast(msg) {
-      const toast = document.getElementById("toast");
-      toast.innerText = msg;
-      toast.classList.add("show");
-      setTimeout(() => toast.classList.remove("show"), 3000);
+    let theme = "dark";
+    let lang = "en";
+    function render() {
+      const bust = Date.now();
+      document.body.className = theme === "light" ? "light" : "";
+      document.getElementById("btn-dark").className = theme === "dark" ? "active" : "";
+      document.getElementById("btn-light").className = theme === "light" ? "active" : "";
+      document.getElementById("btn-en").className = lang === "en" ? "active" : "";
+      document.getElementById("btn-pt").className = lang === "pt" ? "active" : "";
+      document.getElementById("img-hero").src = `assets/hero-${lang}-${theme}.svg?v=${bust}`;
+      document.getElementById("img-telemetry").src = `assets/telemetry-${lang}-${theme}.svg?v=${bust}`;
+      document.getElementById("img-languages").src = `assets/languages-${lang}-${theme}.svg?v=${bust}`;
     }
-
-    async function loadInlineSvg() {
-      try {
-        const res = await fetch(`assets/senior_dashboard.svg?t=${Date.now()}`);
-        if (res.ok) {
-          const svgText = await res.text();
-          document.getElementById("svg-host").innerHTML = svgText;
-        }
-      } catch (e) {
-        console.warn("Could not inline fetch SVG:", e);
-      }
+    function setTheme(t) { theme = t; render(); }
+    function setLang(l) { lang = l; render(); }
+    async function rebuild() {
+      await fetch("/api/rebuild", { method: "POST" });
+      render();
     }
-
-    function refreshImage() {
-      const img = document.getElementById("master-svg");
-      if (img) {
-        img.src = `assets/senior_dashboard.svg?t=${Date.now()}`;
-      } else {
-        loadInlineSvg();
-      }
-    }
-
-    // Auto-detect and ensure rendering
-    window.addEventListener("DOMContentLoaded", () => {
-      const img = document.getElementById("master-svg");
-      if (img && !img.complete) {
-        setTimeout(() => {
-          if (img.naturalWidth === 0) loadInlineSvg();
-        }, 300);
-      }
-    });
-
-    async function rebuildEngine() {
-      try {
-        const res = await fetch("/api/rebuild", { method: "POST" });
-        if (res.ok) {
-          refreshImage();
-          showToast("Dashboard Recompiled");
-        }
-      } catch (e) {
-        showToast("Error recompiling");
-      }
-    }
-
-    async function simulateCommit() {
-      try {
-        const res = await fetch("/api/simulate-commit", { method: "POST" });
-        if (res.ok) {
-          refreshImage();
-          showToast("Activity Simulated");
-        }
-      } catch (e) {
-        showToast("Error simulating");
-      }
-    }
+    render();
   </script>
 </body>
 </html>
