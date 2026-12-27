@@ -50,26 +50,29 @@ Projeto e construo sistemas de ponta a ponta — de APIs backend resilientes e a
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Dart-00B4AB?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/CSS-264DE4?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/Dockerfile-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Dockerfile" />
-  <img src="https://img.shields.io/badge/Shell-89E051?style=flat-square&logo=gnubash&logoColor=111827" alt="Shell" />
+  <img src="https://img.shields.io/badge/PLpgSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PLpgSQL" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/CMake-84CC16?style=flat-square" alt="CMake" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
 ---
 
 ### 🧩 Ecossistema Técnico & Arquitetura
 
-<sub>Foco arquitetural atual detectado: <b>Web Full-Stack · APIs Backend</b></sub>
+<sub>Foco arquitetural atual detectado: <b>Web Full-Stack · Apps Mobile</b></sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>⚙️ Backend & Arquitetura de Sistemas</h4>
-      <p><code>Java 17/21</code> · <code>Spring Boot</code> · <code>Spring Data JPA</code> · <code>Spring Security</code> · <code>Node.js</code> · <code>Express</code> · <code>Python</code> · <code>RESTful APIs</code></p>
+      <p><code>Java 17/21</code> · <code>Spring Boot</code> · <code>Spring Data JPA</code> · <code>Spring Security</code> · <code>Node.js</code> · <code>Express</code> · <code>Python</code> · <code>RESTful APIs</code> · <code>C++</code> · <code>CMake</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>🌐 Frontend, Web & Mobile</h4>
@@ -79,11 +82,11 @@ Projeto e construo sistemas de ponta a ponta — de APIs backend resilientes e a
   <tr>
     <td width="50%" valign="top">
       <h4>🗄️ Dados & Persistência</h4>
-      <p><code>PostgreSQL</code> · <code>MySQL</code> · <code>SQL</code> · <code>H2 Database</code></p>
+      <p><code>PostgreSQL</code> · <code>MySQL</code> · <code>SQL</code> · <code>H2 Database</code> · <code>PLpgSQL</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>🚀 DevOps, Automação & Qualidade</h4>
-      <p><code>Git</code> · <code>GitHub Actions</code> · <code>Docker</code> · <code>Maven</code> · <code>Postman</code> · <code>JUnit</code> · <code>CI/CD</code> · <code>Shell</code></p>
+      <p><code>Git</code> · <code>GitHub Actions</code> · <code>Docker</code> · <code>Maven</code> · <code>Postman</code> · <code>JUnit</code> · <code>CI/CD</code></p>
     </td>
   </tr>
 </table>
@@ -125,6 +128,8 @@ Visão direta dos principais projetos públicos — sem precisar abrir repositó
   </tbody>
 </table>
 
+> 🔒 **+9 repositórios privados** também alimentam automaticamente as métricas de commits, linguagens e arquitetura acima.
+
 ---
 
 ### 🤝 Vamos Conversar
@@ -134,5 +139,5 @@ Aberto a oportunidades como **Engenheiro de Software Full-Stack / Backend / Arqu
 ---
 
 <p align="center">
-  <sub>⚡ Perfil autônomo gerado por engine SVG própria em Node.js + GitHub Actions (zero dependências externas de gráficos).<br>Última sincronização automática: 27/12/2026 · 18:50 UTC</sub>
+  <sub>⚡ Perfil autônomo gerado por engine SVG própria em Node.js + GitHub Actions (zero dependências externas de gráficos).<br>Última sincronização automática: 27/12/2026 · 18:52 UTC</sub>
 </p>

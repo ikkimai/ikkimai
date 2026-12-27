@@ -95,23 +95,23 @@
       <text x="277" y="24" text-anchor="middle" fill="#047857" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.7">LIVE</text>
 
       <line x1="16" y1="39" x2="300" y2="39" stroke="#E2E8F0" stroke-width="1"/>
-      <text x="16" y="64" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Full-Stack Web · Backend APIs</text>
+      <text x="16" y="64" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Full-Stack Web · Mobile Apps</text>
 
       
         <g transform="translate(16, 76)">
           <rect width="89.0" height="21" rx="6" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
+          <circle cx="10" cy="10.5" r="3" fill="#3178C6"/>
+          <text x="18" y="14" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">TypeScript</text>
+        </g>
+        <g transform="translate(111, 76)">
+          <rect width="89.0" height="21" rx="6" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
           <circle cx="10" cy="10.5" r="3" fill="#F7DF1E"/>
           <text x="18" y="14" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">JavaScript</text>
         </g>
-        <g transform="translate(111, 76)">
-          <rect width="63.0" height="21" rx="6" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
-          <circle cx="10" cy="10.5" r="3" fill="#3776AB"/>
-          <text x="18" y="14" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">Python</text>
-        </g>
-        <g transform="translate(180, 76)">
+        <g transform="translate(206, 76)">
           <rect width="58.0" height="21" rx="6" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
-          <circle cx="10" cy="10.5" r="3" fill="#E34F26"/>
-          <text x="18" y="14" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">HTML</text>
+          <circle cx="10" cy="10.5" r="3" fill="#00B4AB"/>
+          <text x="18" y="14" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">Dart</text>
         </g>
 
       <text x="16" y="115" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">github.com/ikkimai</text>
@@ -128,8 +128,8 @@
       <rect x="226.0" y="14" width="28" height="28" rx="8" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
       <g transform="translate(233.0, 21) scale(0.875)"><path d="M3.5 2.5h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2.5 0v11M8.5 6h3M8.5 9h2" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
       <text x="18" y="27" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">REPOSITORIES</text>
-      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">3</text>
-      <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">public · auto-sync</text>
+      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">12</text>
+      <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">3 pub · 9 priv</text>
     </g>
     <g transform="translate(322.0, 204)">
       <rect width="270.0" height="84" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
@@ -137,7 +137,7 @@
       <rect x="226.0" y="14" width="28" height="28" rx="8" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
       <g transform="translate(233.0, 21) scale(0.875)"><circle cx="8" cy="8" r="2.5" fill="none" stroke="#4F46E5" stroke-width="1.5"/><path d="M1.5 8h4M10.5 8h4" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round"/></g>
       <text x="18" y="27" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">VERIFIED COMMITS</text>
-      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">587</text>
+      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">528</text>
       <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">live git history</text>
     </g>
     <g transform="translate(608.0, 204)">
@@ -146,7 +146,7 @@
       <rect x="226.0" y="14" width="28" height="28" rx="8" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
       <g transform="translate(233.0, 21) scale(0.875)"><path d="M5.5 4.5L2 8l3.5 3.5M10.5 4.5L14 8l-3.5 3.5M9 3.5l-2 9" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
       <text x="18" y="27" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">LANGUAGES</text>
-      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">7</text>
+      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">10</text>
       <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">auto-detected live</text>
     </g>
     <g transform="translate(894.0, 204)">
@@ -155,8 +155,8 @@
       <rect x="226.0" y="14" width="28" height="28" rx="8" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
       <g transform="translate(233.0, 21) scale(0.875)"><path d="M8.5 1.75C8.5 1.75 12.5 4.5 12.5 8.5a4.5 4.5 0 1 1-9 0c0-2.1 1.2-3.9 2.3-4.9 0 1.4.8 2.2 1.7 2.2-.2-1.8.4-3.3 1-4.05z" fill="none" stroke="#D97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
       <text x="18" y="27" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">LONGEST STREAK</text>
-      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">32d</text>
-      <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">39 days active</text>
+      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">12d</text>
+      <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">127 days active</text>
     </g>
   </g>
 
