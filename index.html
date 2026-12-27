@@ -86,8 +86,6 @@
     <div class="controls">
       <button id="btn-dark" class="active" onclick="setTheme('dark')">Dark Mode</button>
       <button id="btn-light" onclick="setTheme('light')">Light Mode</button>
-      <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
-      <button id="btn-pt" onclick="setLang('pt')">PT-BR</button>
       <button onclick="rebuild()">Rebuild</button>
     </div>
   </header>
@@ -99,20 +97,16 @@
   </main>
   <script>
     let theme = "dark";
-    let lang = "en";
     function render() {
       const bust = Date.now();
       document.body.className = theme === "light" ? "light" : "";
       document.getElementById("btn-dark").className = theme === "dark" ? "active" : "";
       document.getElementById("btn-light").className = theme === "light" ? "active" : "";
-      document.getElementById("btn-en").className = lang === "en" ? "active" : "";
-      document.getElementById("btn-pt").className = lang === "pt" ? "active" : "";
-      document.getElementById("img-hero").src = `assets/hero-${lang}-${theme}.svg?v=${bust}`;
-      document.getElementById("img-telemetry").src = `assets/telemetry-${lang}-${theme}.svg?v=${bust}`;
-      document.getElementById("img-languages").src = `assets/languages-${lang}-${theme}.svg?v=${bust}`;
+      document.getElementById("img-hero").src = `assets/hero-${theme}.svg?v=${bust}`;
+      document.getElementById("img-telemetry").src = `assets/telemetry-${theme}.svg?v=${bust}`;
+      document.getElementById("img-languages").src = `assets/languages-${theme}.svg?v=${bust}`;
     }
     function setTheme(t) { theme = t; render(); }
-    function setLang(l) { lang = l; render(); }
     async function rebuild() {
       await fetch("/api/rebuild", { method: "POST" });
       render();

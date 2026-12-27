@@ -206,8 +206,8 @@ ${rows}
 </table>${privateNote}${moreNote}`;
 }
 
-function buildReadme(config, data, lang) {
-  const isPt = lang === "pt";
+function buildReadme(config, data) {
+  const lang = "en";
   const discovered = data.architecture?.discoveredByDomain || {};
   const core = config.coreStack || {};
 
@@ -217,78 +217,52 @@ function buildReadme(config, data, lang) {
   const databaseStack = mergeUnique(core.database, discovered.database);
   const devopsStack = mergeUnique(core.devops, discovered.devops);
 
-  const switcher = isPt
-    ? `<p align="right">\n  <a href="README.md">🇺🇸 English</a> &nbsp;|&nbsp; <strong>🇧🇷 Português</strong>\n</p>`
-    : `<p align="right">\n  <strong>🇺🇸 English</strong> &nbsp;|&nbsp; <a href="README.pt-BR.md">🇧🇷 Português</a>\n</p>`;
-
   const heroBlock = buildPictureBlock(
-    `hero-${lang}`,
-    `${config.user.name} — ${config.user.role[lang]}`
+    "hero",
+    `${config.user.name} — ${config.user.role.en}`
   );
   const contactBlock = buildContactBadges(config.contact, lang);
   const telemetryBlock = buildPictureBlock(
-    `telemetry-${lang}`,
-    isPt ? "Telemetria de Engenharia em Tempo Real" : "Real-Time Engineering Telemetry"
+    "telemetry",
+    "Real-Time Engineering Telemetry"
   );
   const languagesBlock = buildPictureBlock(
-    `languages-${lang}`,
-    isPt ? "Espectro Completo de Linguagens" : "Complete Language Spectrum"
+    "languages",
+    "Complete Language Spectrum"
   );
   const langBadgesBlock = buildDynamicLanguageBadges(data.languages);
   const showcaseTable = buildShowcaseTable(config, data, lang);
 
-  const highlights = (config.user.highlights[lang] || [])
+  const highlights = (config.user.highlights.en || [])
     .map((h) => `- ${h.icon} **${h.label}:** ${h.text}`)
     .join("\n");
 
   const syncStamp = formatSyncDate(data.meta?.syncedAt, lang);
-  const archFocus = data.architecture?.focus?.[lang] || "Full-Stack & Systems";
+  const archFocus = data.architecture?.focus?.en || "Full-Stack · Backend APIs";
 
-  const copy = isPt
-    ? {
-        aboutTitle: "Sobre Mim",
-        telemetryTitle: "Telemetria ao Vivo & Todas as Linguagens",
-        telemetryCaption:
-          "Sincronizado automaticamente com o GitHub — sempre que um novo repositório, commit ou linguagem surge, os painéis abaixo escalam e se atualizam sozinhos.",
-        stackTitle: "Ecossistema Técnico & Arquitetura",
-        stackSubtitle: `Foco arquitetural atual detectado: <b>${escapeHtml(archFocus)}</b>`,
-        colBackend: "⚙️ Backend & Arquitetura de Sistemas",
-        colFrontend: "🌐 Frontend, Web & Mobile",
-        colData: "🗄️ Dados & Persistência",
-        colDevops: "🚀 DevOps, Automação & Qualidade",
-        projectsTitle: "Vitrine de Projetos (Auto-Sincronizada)",
-        projectsIntro:
-          "Visão direta dos principais projetos públicos — sem precisar abrir repositório por repositório. Novos repositórios criados no GitHub aparecem aqui automaticamente.",
-        connectTitle: "Vamos Conversar",
-        connectText: `Aberto a oportunidades como **Engenheiro de Software Full-Stack / Backend / Arquiteto de Sistemas** e projetos desafiadores. Fique à vontade para chamar no [LinkedIn](${config.contact.linkedin}), [WhatsApp (${config.contact.whatsappDisplay})](https://wa.me/${config.contact.whatsapp}) ou por [e-mail](mailto:${config.contact.email}).`,
-        footerLine1: "Perfil autônomo gerado por engine SVG própria em Node.js + GitHub Actions (zero dependências externas de gráficos).",
-        footerLine2: `Última sincronização automática: ${syncStamp}`
-      }
-    : {
-        aboutTitle: "Executive Overview",
-        telemetryTitle: "Live Engineering Telemetry & All Languages",
-        telemetryCaption:
-          "Automatically synced with GitHub — whenever a new repository, commit, or programming language appears, the dashboards below scale and update themselves.",
-        stackTitle: "Technical Ecosystem & Architecture",
-        stackSubtitle: `Current auto-detected architectural focus: <b>${escapeHtml(archFocus)}</b>`,
-        colBackend: "⚙️ Backend & Systems Architecture",
-        colFrontend: "🌐 Frontend, Web & Mobile",
-        colData: "🗄️ Data & Persistence",
-        colDevops: "🚀 DevOps, Automation & Quality",
-        projectsTitle: "Project Showcase (Auto-Synced)",
-        projectsIntro:
-          "A high-level view of key public repositories so you can understand my architecture and engineering style in seconds. Newly created GitHub repositories are indexed here automatically.",
-        connectTitle: "Let's Connect",
-        connectText: `Open to **Full-Stack Software Engineering, Backend, and Systems Architecture** opportunities. Reach out via [LinkedIn](${config.contact.linkedin}), [WhatsApp (${config.contact.whatsappDisplay})](https://wa.me/${config.contact.whatsapp}), or [Email](mailto:${config.contact.email}).`,
-        footerLine1: "Autonomous living profile powered by a custom zero-dependency Node.js SVG engine & GitHub Actions.",
-        footerLine2: `Last automatic sync: ${syncStamp}`
-      };
+  const copy = {
+    aboutTitle: "Executive Overview",
+    telemetryTitle: "Live Engineering Telemetry & All Languages",
+    telemetryCaption:
+      "Automatically synced with GitHub — whenever a new repository, commit, or programming language appears, the dashboards below scale and update themselves.",
+    stackTitle: "Technical Ecosystem & Architecture",
+    stackSubtitle: `Current auto-detected architectural focus: <b>${escapeHtml(archFocus)}</b>`,
+    colBackend: "⚙️ Backend & Systems Architecture",
+    colFrontend: "🌐 Frontend, Web & Mobile",
+    colData: "🗄️ Data & Persistence",
+    colDevops: "🚀 DevOps, Automation & Quality",
+    projectsTitle: "Project Showcase (Auto-Synced)",
+    projectsIntro:
+      "A high-level view of key public repositories so you can understand my architecture and engineering style in seconds. Newly created GitHub repositories are indexed here automatically.",
+    connectTitle: "Let's Connect",
+    connectText: `Open to **Full-Stack Software Engineering, Backend, and Systems Architecture** opportunities. Reach out via [LinkedIn](${config.contact.linkedin}), [WhatsApp (${config.contact.whatsappDisplay})](https://wa.me/${config.contact.whatsapp}), or [Email](mailto:${config.contact.email}).`,
+    footerLine1: "Autonomous living profile powered by a custom zero-dependency Node.js SVG engine & GitHub Actions.",
+    footerLine2: `Last automatic sync: ${syncStamp}`
+  };
 
   const frontendAndMobile = mergeUnique(frontendStack, mobileStack);
 
-  return `${switcher}
-
-${heroBlock}
+  return `${heroBlock}
 
 ${contactBlock}
 
@@ -380,31 +354,24 @@ function build() {
 
   fs.mkdirSync(ASSETS_DIR, { recursive: true });
 
-  const locales = ["en", "pt"];
   const themes = ["dark", "light"];
 
-  for (const lang of locales) {
-    for (const themeName of themes) {
-      const heroSvg = renderHero({ config, data, themeName, lang });
-      fs.writeFileSync(path.join(ASSETS_DIR, `hero-${lang}-${themeName}.svg`), heroSvg, "utf8");
+  for (const themeName of themes) {
+    const heroSvg = renderHero({ config, data, themeName, lang: "en" });
+    fs.writeFileSync(path.join(ASSETS_DIR, `hero-${themeName}.svg`), heroSvg, "utf8");
 
-      const telemetrySvg = renderTelemetry({ data, themeName, lang });
-      fs.writeFileSync(path.join(ASSETS_DIR, `telemetry-${lang}-${themeName}.svg`), telemetrySvg, "utf8");
+    const telemetrySvg = renderTelemetry({ data, themeName, lang: "en" });
+    fs.writeFileSync(path.join(ASSETS_DIR, `telemetry-${themeName}.svg`), telemetrySvg, "utf8");
 
-      const languagesSvg = renderLanguages({ data, themeName, lang });
-      fs.writeFileSync(path.join(ASSETS_DIR, `languages-${lang}-${themeName}.svg`), languagesSvg, "utf8");
-    }
+    const languagesSvg = renderLanguages({ data, themeName, lang: "en" });
+    fs.writeFileSync(path.join(ASSETS_DIR, `languages-${themeName}.svg`), languagesSvg, "utf8");
   }
-  console.log("[Build] Rendered 12 adaptive Dark/Light & EN/PT-BR SVGs into assets/.");
+  console.log("[Build] Rendered 6 adaptive Dark/Light SVGs into assets/.");
 
-  const readmeEn = buildReadme(config, data, "en");
-  const readmePt = buildReadme(config, data, "pt");
-
+  const readmeEn = buildReadme(config, data);
   fs.writeFileSync(path.join(ROOT_DIR, "README.md"), readmeEn, "utf8");
-  fs.writeFileSync(path.join(ROOT_DIR, "README.pt-BR.md"), readmePt, "utf8");
 
   console.log(`[Build] Generated README.md (${(readmeEn.length / 1024).toFixed(2)} KB)`);
-  console.log(`[Build] Generated README.pt-BR.md (${(readmePt.length / 1024).toFixed(2)} KB)`);
   console.log("=========================================================");
 }
 

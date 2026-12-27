@@ -39,17 +39,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/fetchStats.js
 
-      - name: Build adaptive SVGs and bilingual READMEs
+      - name: Build adaptive SVGs and README
         run: node scripts/build.js
 
       - name: Commit & push updates if changed
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/*.svg api/github-data.json README.md README.pt-BR.md
+          git add assets/*.svg api/github-data.json README.md
           if git diff --staged --quiet; then
             echo "No telemetry or visual changes detected. Profile is up to date."
           else
-            git commit -m "chore(profile): auto-sync telemetry, languages & READMEs [skip ci]"
+            git commit -m "chore(profile): auto-sync telemetry, languages & README [skip ci]"
             git push
           fi

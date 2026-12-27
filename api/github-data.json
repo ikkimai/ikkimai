@@ -1,9 +1,9 @@
 {
   "meta": {
     "engine": "ikkimai Autonomous Profile Engine v3.1",
-    "syncedAt": "2026-12-27T18:52:20.451Z",
-    "patEnabled": true,
-    "activityMode": "graphql-full"
+    "syncedAt": "2026-12-27T22:41:36.445Z",
+    "patEnabled": false,
+    "activityMode": "rest-public-fallback"
   },
   "user": {
     "login": "ikkimai",
@@ -16,228 +16,193 @@
     "followers": 0
   },
   "stats": {
-    "totalRepos": 12,
+    "totalRepos": 3,
     "publicRepos": 3,
-    "privateRepos": 9,
+    "privateRepos": 0,
     "totalStars": 0,
     "totalForks": 0,
-    "languagesCount": 10,
-    "totalBytes": 10229349,
-    "totalCodeSize": "9.76 MB",
-    "totalCommits": 528,
-    "totalContributions": 540,
+    "languagesCount": 7,
+    "totalBytes": 206032,
+    "totalCodeSize": "201.2 KB",
+    "totalCommits": 589,
+    "totalContributions": 589,
     "restrictedContributions": 0,
     "totalPRs": 0,
-    "currentStreak": 1,
-    "longestStreak": 12,
-    "activeDays": 127
+    "currentStreak": 31,
+    "longestStreak": 31,
+    "activeDays": 38
   },
   "architecture": {
     "scores": {
-      "backend": 1.41773440323524,
-      "frontend": 93.30074670440906,
-      "mobile": 4.406761368685339,
-      "database": 0.7908714425522094,
-      "devops": 0
+      "backend": 39.79527452046284,
+      "frontend": 58.66758561776812,
+      "mobile": 0,
+      "database": 0,
+      "devops": 1.5371398617690455
     },
     "rankedDomains": [
       "frontend",
-      "mobile",
       "backend",
-      "database"
+      "devops"
     ],
     "focus": {
-      "en": "Full-Stack Web · Mobile Apps",
-      "pt": "Web Full-Stack · Apps Mobile"
+      "en": "Full-Stack Web · Backend APIs",
+      "pt": "Web Full-Stack · APIs Backend"
     },
     "discoveredByDomain": {
       "backend": [
         "Python",
-        "C++",
-        "CMake",
         "Java"
       ],
       "frontend": [
-        "TypeScript",
         "JavaScript",
         "HTML",
         "CSS"
       ],
-      "mobile": [
-        "Dart"
-      ],
-      "database": [
-        "PLpgSQL"
-      ],
-      "devops": []
+      "mobile": [],
+      "database": [],
+      "devops": [
+        "Dockerfile",
+        "Shell"
+      ]
     }
   },
   "languages": [
     {
-      "name": "TypeScript",
-      "bytes": 7845399,
-      "formattedBytes": "7.48 MB",
-      "rawPct": 76.69499789282779,
-      "pct": "76.7%",
-      "color": "#3178C6",
-      "domain": "frontend",
-      "badge": "typescript"
-    },
-    {
       "name": "JavaScript",
-      "bytes": 1525267,
-      "formattedBytes": "1.45 MB",
-      "rawPct": 14.910694707942804,
-      "pct": "14.9%",
+      "bytes": 83263,
+      "formattedBytes": "81.3 KB",
+      "rawPct": 40.412654344956124,
+      "pct": "40.4%",
       "color": "#F7DF1E",
       "domain": "frontend",
       "badge": "javascript"
     },
     {
-      "name": "Dart",
-      "bytes": 450783,
-      "formattedBytes": "440.2 KB",
-      "rawPct": 4.406761368685339,
-      "pct": "4.4%",
-      "color": "#00B4AB",
-      "domain": "mobile",
-      "badge": "dart"
-    },
-    {
-      "name": "HTML",
-      "bytes": 90270,
-      "formattedBytes": "88.2 KB",
-      "rawPct": 0.8824608486815729,
-      "pct": "0.9%",
-      "color": "#E34F26",
-      "domain": "frontend",
-      "badge": "html5"
-    },
-    {
       "name": "Python",
-      "bytes": 85142,
-      "formattedBytes": "83.1 KB",
-      "rawPct": 0.8323305813498004,
-      "pct": "0.8%",
+      "bytes": 67848,
+      "formattedBytes": "66.3 KB",
+      "rawPct": 32.93080686495301,
+      "pct": "32.9%",
       "color": "#3776AB",
       "domain": "backend",
       "badge": "python"
     },
     {
-      "name": "CSS",
-      "bytes": 83123,
-      "formattedBytes": "81.2 KB",
-      "rawPct": 0.8125932549568893,
-      "pct": "0.8%",
-      "color": "#264DE4",
+      "name": "HTML",
+      "bytes": 34119,
+      "formattedBytes": "33.3 KB",
+      "rawPct": 16.560048924438924,
+      "pct": "16.6%",
+      "color": "#E34F26",
       "domain": "frontend",
-      "badge": "css3"
-    },
-    {
-      "name": "PLpgSQL",
-      "bytes": 80901,
-      "formattedBytes": "79.0 KB",
-      "rawPct": 0.7908714425522094,
-      "pct": "0.8%",
-      "color": "#336791",
-      "domain": "database",
-      "badge": "postgresql"
-    },
-    {
-      "name": "C++",
-      "bytes": 25904,
-      "formattedBytes": "25.3 KB",
-      "rawPct": 0.2532321460534781,
-      "pct": "0.3%",
-      "color": "#00599C",
-      "domain": "backend",
-      "badge": "cplusplus"
-    },
-    {
-      "name": "CMake",
-      "bytes": 19836,
-      "formattedBytes": "19.4 KB",
-      "rawPct": 0.19391263314996876,
-      "pct": "0.2%",
-      "color": "#84CC16",
-      "domain": "backend",
-      "badge": null
+      "badge": "html5"
     },
     {
       "name": "Java",
       "bytes": 14143,
       "formattedBytes": "13.8 KB",
-      "rawPct": 0.13825904268199277,
-      "pct": "0.1%",
+      "rawPct": 6.864467655509824,
+      "pct": "6.9%",
       "color": "#ED8B00",
       "domain": "backend",
       "badge": "openjdk"
+    },
+    {
+      "name": "CSS",
+      "bytes": 3492,
+      "formattedBytes": "3.4 KB",
+      "rawPct": 1.6948823483730682,
+      "pct": "1.7%",
+      "color": "#264DE4",
+      "domain": "frontend",
+      "badge": "css3"
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 1828,
+      "formattedBytes": "1.8 KB",
+      "rawPct": 0.8872408169604721,
+      "pct": "0.9%",
+      "color": "#2496ED",
+      "domain": "devops",
+      "badge": "docker"
+    },
+    {
+      "name": "Shell",
+      "bytes": 1339,
+      "formattedBytes": "1.3 KB",
+      "rawPct": 0.6498990448085734,
+      "pct": "0.6%",
+      "color": "#89E051",
+      "domain": "devops",
+      "badge": "gnubash"
     }
   ],
   "weeklyPulse": [
     {
       "weekStart": "2026-07-19",
-      "count": 29
+      "count": 0
     },
     {
       "weekStart": "2026-07-26",
-      "count": 9
+      "count": 0
     },
     {
       "weekStart": "2026-08-02",
-      "count": 5
+      "count": 0
     },
     {
       "weekStart": "2026-08-09",
-      "count": 7
+      "count": 0
     },
     {
       "weekStart": "2026-08-16",
-      "count": 4
+      "count": 0
     },
     {
       "weekStart": "2026-08-23",
-      "count": 14
+      "count": 0
     },
     {
       "weekStart": "2026-08-30",
-      "count": 21
+      "count": 0
     },
     {
       "weekStart": "2026-09-06",
-      "count": 21
+      "count": 0
     },
     {
       "weekStart": "2026-09-13",
-      "count": 45
+      "count": 0
     },
     {
       "weekStart": "2026-09-20",
-      "count": 14
+      "count": 0
     },
     {
       "weekStart": "2026-09-27",
-      "count": 52
+      "count": 0
     },
     {
       "weekStart": "2026-10-04",
-      "count": 26
+      "count": 0
     },
     {
       "weekStart": "2026-10-11",
-      "count": 13
+      "count": 0
     },
     {
       "weekStart": "2026-10-18",
-      "count": 6
+      "count": 0
     },
     {
       "weekStart": "2026-10-25",
-      "count": 12
+      "count": 6
     },
     {
       "weekStart": "2026-11-01",
-      "count": 28
+      "count": 0
     },
     {
       "weekStart": "2026-11-08",
@@ -249,27 +214,27 @@
     },
     {
       "weekStart": "2026-11-22",
-      "count": 2
+      "count": 0
     },
     {
       "weekStart": "2026-11-29",
-      "count": 0
+      "count": 12
     },
     {
       "weekStart": "2026-12-06",
-      "count": 3
+      "count": 18
     },
     {
       "weekStart": "2026-12-13",
-      "count": 0
+      "count": 18
     },
     {
       "weekStart": "2026-12-20",
-      "count": 1
+      "count": 24
     },
     {
       "weekStart": "2026-12-27",
-      "count": 1
+      "count": 30
     }
   ],
   "repositories": [
@@ -311,7 +276,7 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-27T18:51:59Z",
+      "pushedAt": "2026-12-27T18:52:21Z",
       "updatedAt": "2026-11-12T06:50:52Z",
       "isPrivate": false,
       "isProfileRepo": true,
