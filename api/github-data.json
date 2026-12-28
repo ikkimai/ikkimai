@@ -1,7 +1,7 @@
 {
   "meta": {
     "engine": "ikkimai Autonomous Profile Engine v3.1",
-    "syncedAt": "2026-12-27T22:43:25.833Z",
+    "syncedAt": "2026-12-28T03:53:41.036Z",
     "patEnabled": true,
     "activityMode": "graphql-full"
   },
@@ -22,10 +22,10 @@
     "totalStars": 0,
     "totalForks": 0,
     "languagesCount": 10,
-    "totalBytes": 10452750,
+    "totalBytes": 10455075,
     "totalCodeSize": "9.97 MB",
-    "totalCommits": 531,
-    "totalContributions": 544,
+    "totalCommits": 537,
+    "totalContributions": 550,
     "restrictedContributions": 0,
     "totalPRs": 0,
     "currentStreak": 1,
@@ -34,10 +34,10 @@
   },
   "architecture": {
     "scores": {
-      "backend": 1.387433928870393,
-      "frontend": 93.44392623950635,
-      "mobile": 4.312578029705102,
-      "database": 0.7739685728636004,
+      "backend": 1.3871253912573558,
+      "frontend": 93.44538417945353,
+      "mobile": 4.311618998428993,
+      "database": 0.7737964577011642,
       "devops": 0
     },
     "rankedDomains": [
@@ -75,9 +75,9 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 8056100,
-      "formattedBytes": "7.68 MB",
-      "rawPct": 77.07158403291,
+      "bytes": 8061259,
+      "formattedBytes": "7.69 MB",
+      "rawPct": 77.10378930806331,
       "pct": "77.1%",
       "color": "#3178C6",
       "domain": "frontend",
@@ -85,10 +85,10 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 1532735,
+      "bytes": 1530302,
       "formattedBytes": "1.46 MB",
-      "rawPct": 14.663461768434145,
-      "pct": "14.7%",
+      "rawPct": 14.636929912028368,
+      "pct": "14.6%",
       "color": "#F7DF1E",
       "domain": "frontend",
       "badge": "javascript"
@@ -97,7 +97,7 @@
       "name": "Dart",
       "bytes": 450783,
       "formattedBytes": "440.2 KB",
-      "rawPct": 4.312578029705102,
+      "rawPct": 4.311618998428993,
       "pct": "4.3%",
       "color": "#00B4AB",
       "domain": "mobile",
@@ -105,9 +105,9 @@
     },
     {
       "name": "HTML",
-      "bytes": 89541,
-      "formattedBytes": "87.4 KB",
-      "rawPct": 0.8566262466814953,
+      "bytes": 89140,
+      "formattedBytes": "87.1 KB",
+      "rawPct": 0.8526002922025907,
       "pct": "0.9%",
       "color": "#E34F26",
       "domain": "frontend",
@@ -117,7 +117,7 @@
       "name": "CSS",
       "bytes": 89084,
       "formattedBytes": "87.0 KB",
-      "rawPct": 0.8522541914807108,
+      "rawPct": 0.8520646671592503,
       "pct": "0.9%",
       "color": "#264DE4",
       "domain": "frontend",
@@ -127,7 +127,7 @@
       "name": "Python",
       "bytes": 85142,
       "formattedBytes": "83.1 KB",
-      "rawPct": 0.8145416278012962,
+      "rawPct": 0.8143604900012672,
       "pct": "0.8%",
       "color": "#3776AB",
       "domain": "backend",
@@ -137,7 +137,7 @@
       "name": "PLpgSQL",
       "bytes": 80901,
       "formattedBytes": "79.0 KB",
-      "rawPct": 0.7739685728636004,
+      "rawPct": 0.7737964577011642,
       "pct": "0.8%",
       "color": "#336791",
       "domain": "database",
@@ -147,7 +147,7 @@
       "name": "C++",
       "bytes": 25904,
       "formattedBytes": "25.3 KB",
-      "rawPct": 0.247819951687355,
+      "rawPct": 0.2477648414765078,
       "pct": "0.2%",
       "color": "#00599C",
       "domain": "backend",
@@ -157,7 +157,7 @@
       "name": "CMake",
       "bytes": 19836,
       "formattedBytes": "19.4 KB",
-      "rawPct": 0.18976824280691684,
+      "rawPct": 0.18972604213743088,
       "pct": "0.2%",
       "color": "#84CC16",
       "domain": "backend",
@@ -167,7 +167,7 @@
       "name": "Java",
       "bytes": 14143,
       "formattedBytes": "13.8 KB",
-      "rawPct": 0.1353041065748248,
+      "rawPct": 0.13527401764214986,
       "pct": "0.1%",
       "color": "#ED8B00",
       "domain": "backend",
@@ -269,7 +269,7 @@
     },
     {
       "weekStart": "2026-12-27",
-      "count": 5
+      "count": 11
     }
   ],
   "repositories": [
@@ -311,7 +311,7 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-27T22:43:09Z",
+      "pushedAt": "2026-12-27T22:43:27Z",
       "updatedAt": "2026-11-12T06:50:52Z",
       "isPrivate": false,
       "isProfileRepo": true,
