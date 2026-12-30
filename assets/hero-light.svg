@@ -137,7 +137,7 @@
       <rect x="226.0" y="14" width="28" height="28" rx="8" fill="#F1F5F9" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"/>
       <g transform="translate(233.0, 21) scale(0.875)"><circle cx="8" cy="8" r="2.5" fill="none" stroke="#4F46E5" stroke-width="1.5"/><path d="M1.5 8h4M10.5 8h4" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round"/></g>
       <text x="18" y="27" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">VERIFIED COMMITS</text>
-      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">537</text>
+      <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">538</text>
       <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">live git history</text>
     </g>
     <g transform="translate(608.0, 204)">
@@ -156,7 +156,7 @@
       <g transform="translate(233.0, 21) scale(0.875)"><path d="M8.5 1.75C8.5 1.75 12.5 4.5 12.5 8.5a4.5 4.5 0 1 1-9 0c0-2.1 1.2-3.9 2.3-4.9 0 1.4.8 2.2 1.7 2.2-.2-1.8.4-3.3 1-4.05z" fill="none" stroke="#D97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
       <text x="18" y="27" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">LONGEST STREAK</text>
       <text x="18" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">12d</text>
-      <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">127 days active</text>
+      <text x="18" y="73" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">128 days active</text>
     </g>
   </g>
 

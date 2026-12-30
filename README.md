@@ -49,8 +49,8 @@ I design and build end-to-end software systems — from resilient backend APIs a
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Dart-00B4AB?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS-264DE4?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PLpgSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PLpgSQL" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
@@ -135,5 +135,5 @@ Open to **Full-Stack Software Engineering, Backend, and Systems Architecture** o
 ---
 
 <p align="center">
-  <sub>⚡ Autonomous living profile powered by a custom zero-dependency Node.js SVG engine & GitHub Actions.<br>Last automatic sync: 2026-12-29 · 22:56 UTC</sub>
+  <sub>⚡ Autonomous living profile powered by a custom zero-dependency Node.js SVG engine & GitHub Actions.<br>Last automatic sync: 2026-12-30 · 04:09 UTC</sub>
 </p>
