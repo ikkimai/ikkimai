@@ -35,7 +35,7 @@
     <g transform="translate(876, 22)">
       <rect width="292" height="30" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
       <circle cx="17" cy="15" r="3.5" fill="#059669"/>
-      <text x="28" y="18.5" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">AUTO-SYNC · 2026-12-30 · 23:05 UTC</text>
+      <text x="28" y="18.5" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">AUTO-SYNC · 2026-12-31 · 04:20 UTC</text>
     </g>
 
     <!-- Left 2x2 Metric Tiles -->
@@ -59,10 +59,10 @@
     <g transform="translate(32, 172)">
       <rect width="262" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
       <rect x="0" y="16" width="3" height="46" rx="1.5" fill="#059669"/>
-      <text x="16" y="26" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.8">CURRENT STREAK</text>
+      <text x="16" y="26" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.8">ACTIVE CODING DAYS</text>
       <g transform="translate(234, 13) scale(0.813)"><path d="M8.5 1.75C8.5 1.75 12.5 4.5 12.5 8.5a4.5 4.5 0 1 1-9 0c0-2.1 1.2-3.9 2.3-4.9 0 1.4.8 2.2 1.7 2.2-.2-1.8.4-3.3 1-4.05z" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-      <text x="16" y="54" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.4">1 day</text>
-      <text x="248" y="53" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">best: 12d</text>
+      <text x="16" y="54" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.4">128 days</text>
+      <text x="248" y="53" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">best: 12 days</text>
     </g>
     <g transform="translate(310, 172)">
       <rect width="262" height="78" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
