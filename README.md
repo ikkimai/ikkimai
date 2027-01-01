@@ -113,7 +113,7 @@ A high-level view of key public repositories so you can understand my architectu
       <td><b><a href="https://github.com/ikkimai/ikkimai">ikkimai</a></b><br><sub>Autonomous Profile Engine</sub></td>
       <td><code>Node.js · SVG Engine · GitHub Actions</code></td>
       <td>Zero-dependency vector graphics &amp; telemetry engine that automatically syncs GitHub metrics, languages, and bilingual READMEs.</td>
-      <td align="center"><code>Dec 2026</code></td>
+      <td align="center"><code>Jan 2027</code></td>
     </tr>
     <tr>
       <td><b><a href="https://github.com/ikkimai/ytb_down">ytb_down</a></b> · <a href="https://ytb-dowl.vercel.app">Live ↗</a><br><sub>Media Automation</sub></td>
@@ -135,5 +135,5 @@ Open to **Full-Stack Software Engineering, Backend, and Systems Architecture** o
 ---
 
 <p align="center">
-  <sub>⚡ Autonomous living profile powered by a custom zero-dependency Node.js SVG engine & GitHub Actions.<br>Last automatic sync: 2027-01-01 · 04:38 UTC</sub>
+  <sub>⚡ Autonomous living profile powered by a custom zero-dependency Node.js SVG engine & GitHub Actions.<br>Last automatic sync: 2027-01-01 · 14:11 UTC</sub>
 </p>
