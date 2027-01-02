@@ -24,22 +24,22 @@
     <!-- Summary Pill (aligned with Telemetry sync pill) -->
     <g transform="translate(876, 22)">
       <rect width="292" height="30" rx="15" fill="rgba(56, 189, 248, 0.10)" stroke="rgba(56, 189, 248, 0.28)" stroke-width="1"/>
-      <text x="146" y="18.5" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">10 languages · 9.97 MB analyzed</text>
+      <text x="146" y="18.5" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">10 languages · 10.55 MB analyzed</text>
     </g>
 
     <!-- Full-Width Stacked Language Spectrum Bar -->
     <rect x="32" y="76" width="1136" height="14" rx="7" fill="#1E293B"/>
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="32.00" y="76" width="876.61" height="14" fill="#3178C6"/>
-      <rect x="908.61" y="76" width="166.41" height="14" fill="#F7DF1E"/><line x1="908.61" y1="76" x2="908.61" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1075.02" y="76" width="49.02" height="14" fill="#00B4AB"/><line x1="1075.02" y1="76" x2="1075.02" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1124.04" y="76" width="9.70" height="14" fill="#264DE4"/><line x1="1124.04" y1="76" x2="1124.04" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1133.74" y="76" width="9.69" height="14" fill="#E34F26"/><line x1="1133.74" y1="76" x2="1133.74" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1143.43" y="76" width="9.26" height="14" fill="#3776AB"/><line x1="1143.43" y1="76" x2="1143.43" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1152.69" y="76" width="8.80" height="14" fill="#336791"/><line x1="1152.69" y1="76" x2="1152.69" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1161.49" y="76" width="4.00" height="14" fill="#00599C"/><line x1="1161.49" y1="76" x2="1161.49" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1165.49" y="76" width="4.00" height="14" fill="#84CC16"/><line x1="1165.49" y1="76" x2="1165.49" y2="90" stroke="#0B1220" stroke-width="1.5"/>
-      <rect x="1169.49" y="76" width="3.00" height="14" fill="#ED8B00"/><line x1="1169.49" y1="76" x2="1169.49" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="32.00" y="76" width="888.96" height="14" fill="#3178C6"/>
+      <rect x="920.96" y="76" width="157.33" height="14" fill="#F7DF1E"/><line x1="920.96" y1="76" x2="920.96" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1078.29" y="76" width="46.33" height="14" fill="#00B4AB"/><line x1="1078.29" y1="76" x2="1078.29" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1124.62" y="76" width="11.00" height="14" fill="#264DE4"/><line x1="1124.62" y1="76" x2="1124.62" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1135.62" y="76" width="9.16" height="14" fill="#E34F26"/><line x1="1135.62" y1="76" x2="1135.62" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1144.78" y="76" width="8.75" height="14" fill="#3776AB"/><line x1="1144.78" y1="76" x2="1144.78" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1153.53" y="76" width="8.31" height="14" fill="#336791"/><line x1="1153.53" y1="76" x2="1153.53" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1161.85" y="76" width="4.00" height="14" fill="#00599C"/><line x1="1161.85" y1="76" x2="1161.85" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1165.85" y="76" width="4.00" height="14" fill="#84CC16"/><line x1="1165.85" y1="76" x2="1165.85" y2="90" stroke="#0B1220" stroke-width="1.5"/>
+      <rect x="1169.85" y="76" width="3.00" height="14" fill="#ED8B00"/><line x1="1169.85" y1="76" x2="1169.85" y2="90" stroke="#0B1220" stroke-width="1.5"/>
     </g>
 
     <!-- Auto-Scaling Language Grid -->
@@ -49,20 +49,20 @@
       <circle cx="20" cy="23" r="7" fill="#3178C6" fill-opacity="0.16"/>
       <circle cx="20" cy="23" r="4" fill="#3178C6"/>
       <text x="34" y="27" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">TypeScript</text>
-      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">77.1%</text>
+      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">78.2%</text>
       <rect x="16" y="39" width="337.3" height="6" rx="3" fill="#1E293B"/>
-      <rect x="16" y="39" width="260.1" height="6" rx="3" fill="#3178C6"/>
+      <rect x="16" y="39" width="263.8" height="6" rx="3" fill="#3178C6"/>
       <text x="16" y="59" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.7">FRONTEND</text>
-      <text x="353.3" y="59" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">7.69 MB</text>
+      <text x="353.3" y="59" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">8.25 MB</text>
     </g>
     <g transform="translate(415.3, 108)">
       <rect width="369.3" height="70" rx="12" fill="#111A2E" stroke="#1E2D45" stroke-width="1"/>
       <circle cx="20" cy="23" r="7" fill="#F7DF1E" fill-opacity="0.16"/>
       <circle cx="20" cy="23" r="4" fill="#F7DF1E"/>
       <text x="34" y="27" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">JavaScript</text>
-      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">14.6%</text>
+      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">13.8%</text>
       <rect x="16" y="39" width="337.3" height="6" rx="3" fill="#1E293B"/>
-      <rect x="16" y="39" width="49.4" height="6" rx="3" fill="#F7DF1E"/>
+      <rect x="16" y="39" width="46.7" height="6" rx="3" fill="#F7DF1E"/>
       <text x="16" y="59" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.7">FRONTEND</text>
       <text x="353.3" y="59" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">1.46 MB</text>
     </g>
@@ -71,9 +71,9 @@
       <circle cx="20" cy="23" r="7" fill="#00B4AB" fill-opacity="0.16"/>
       <circle cx="20" cy="23" r="4" fill="#00B4AB"/>
       <text x="34" y="27" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Dart</text>
-      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">4.3%</text>
+      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">4.1%</text>
       <rect x="16" y="39" width="337.3" height="6" rx="3" fill="#1E293B"/>
-      <rect x="16" y="39" width="14.5" height="6" rx="3" fill="#00B4AB"/>
+      <rect x="16" y="39" width="13.7" height="6" rx="3" fill="#00B4AB"/>
       <text x="16" y="59" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.7">MOBILE</text>
       <text x="353.3" y="59" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">440.2 KB</text>
     </g>
@@ -82,18 +82,18 @@
       <circle cx="20" cy="23" r="7" fill="#264DE4" fill-opacity="0.16"/>
       <circle cx="20" cy="23" r="4" fill="#264DE4"/>
       <text x="34" y="27" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">CSS</text>
-      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">0.9%</text>
+      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">1.0%</text>
       <rect x="16" y="39" width="337.3" height="6" rx="3" fill="#1E293B"/>
       <rect x="16" y="39" width="5.0" height="6" rx="3" fill="#264DE4"/>
       <text x="16" y="59" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.7">FRONTEND</text>
-      <text x="353.3" y="59" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">87.1 KB</text>
+      <text x="353.3" y="59" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">104.5 KB</text>
     </g>
     <g transform="translate(415.3, 192)">
       <rect width="369.3" height="70" rx="12" fill="#111A2E" stroke="#1E2D45" stroke-width="1"/>
       <circle cx="20" cy="23" r="7" fill="#E34F26" fill-opacity="0.16"/>
       <circle cx="20" cy="23" r="4" fill="#E34F26"/>
       <text x="34" y="27" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">HTML</text>
-      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">0.9%</text>
+      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">0.8%</text>
       <rect x="16" y="39" width="337.3" height="6" rx="3" fill="#1E293B"/>
       <rect x="16" y="39" width="5.0" height="6" rx="3" fill="#E34F26"/>
       <text x="16" y="59" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.7">FRONTEND</text>
@@ -115,7 +115,7 @@
       <circle cx="20" cy="23" r="7" fill="#336791" fill-opacity="0.16"/>
       <circle cx="20" cy="23" r="4" fill="#336791"/>
       <text x="34" y="27" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">PLpgSQL</text>
-      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">0.8%</text>
+      <text x="353.3" y="27" text-anchor="end" fill="#F8FAFC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">0.7%</text>
       <rect x="16" y="39" width="337.3" height="6" rx="3" fill="#1E293B"/>
       <rect x="16" y="39" width="5.0" height="6" rx="3" fill="#336791"/>
       <text x="16" y="59" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.7">DATABASE</text>
